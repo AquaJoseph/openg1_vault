@@ -93,7 +93,27 @@
   "taskEditorSurface": "modal",
   "editorSaveModifier": "Shift",
   "projectSurface": "overview",
-  "projectFilters": {},
+  "projectFilters": {
+    "project:Projects/OpenG1/MiniG1/MiniG1.md": {
+      "filter": {
+        "conditions": [],
+        "showArchived": false
+      },
+      "activeSavedViewId": null,
+      "sort": [
+        {
+          "key": "status",
+          "dir": "asc"
+        }
+      ],
+      "group": {
+        "field": "status"
+      },
+      "fields": {},
+      "ganttGranularity": "week",
+      "nonWorkingDays": {}
+    }
+  },
   "defaultFields": {},
   "scopeViews": {},
   "collapsedTasks": {},

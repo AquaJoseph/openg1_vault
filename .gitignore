@@ -1,0 +1,21 @@
+# Obsidian: personal workspace state
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/workspaces.json
+.obsidian/cache
+
+# Obsidian Git plugin's own data file
+.obsidian/plugins/obsidian-git/data.json
+
+# Deleted notes
+.trash/
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor clutter
+.vscode/
+*.swp
+*~

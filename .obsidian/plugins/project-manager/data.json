@@ -96,13 +96,21 @@
   "projectFilters": {
     "project:Projects/OpenG1/MiniG1/MiniG1.md": {
       "filter": {
-        "conditions": [],
+        "conditions": [
+          {
+            "field": "assignee",
+            "op": "any",
+            "value": [
+              "Lucci"
+            ]
+          }
+        ],
         "showArchived": false
       },
       "activeSavedViewId": null,
       "sort": [
         {
-          "key": "status",
+          "key": "assignees",
           "dir": "asc"
         }
       ],
